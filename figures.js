@@ -258,7 +258,7 @@ for(const el of document.querySelectorAll('[data-figure]')){
      const dlg=document.createElement('dialog')
      dlg.className='demo-modal'
      dlg.setAttribute('aria-label',el.getAttribute('aria-label'))
-     dlg.innerHTML='<div class="demo-nav"><a href="'+id+'.html">Project details ↗</a><button type="button">Close ×</button></div><div class="mount"></div>'
+     dlg.innerHTML='<div class="demo-nav"><a href="'+id+'.html">Project details <svg aria-hidden="true" width="0.86em" height="0.86em" style="vertical-align:-.04em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a><button type="button">Close ×</button></div><div class="mount"></div>'
      document.body.append(dlg)
      dlg.onclose=()=>dlg.remove()
      dlg.querySelector('button').onclick=()=>dlg.close()

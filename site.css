@@ -192,7 +192,8 @@ dialog article{touch-action:pan-y}
 .hero>div:first-child{width:100%;min-width:0}
 .c .card p{font-size:14px;line-height:1.5}
 .home .hero .intro,.c .home .card p{font-size:13px;line-height:1.5}
-.home .hero .intro{font-size:13.5px}
+.home .hero .intro{font-size:14px}
+@media(max-width:650px){.home .hero .intro{font-size:15px}}
 .group + .grid .project-link h3{font-family:Inter,Arial,sans-serif;font-weight:500}
 @media(min-width:851px) and (max-width:1290px){
   .c .home{grid-template-columns:minmax(302px,40%) minmax(0,1fr)}
