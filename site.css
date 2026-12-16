@@ -192,8 +192,8 @@ dialog article{touch-action:pan-y}
 .hero>div:first-child{width:100%;min-width:0}
 .c .card p{font-size:14px;line-height:1.5}
 .home .hero .intro,.c .home .card p{font-size:13px;line-height:1.5}
-.hero .intro{container-type:inline-size}
-.intro .tagline{font:italic 14px/1.35 "Times New Roman",Times,serif;letter-spacing:normal;color:#536b86;white-space:nowrap}
+.home .hero .intro{font-size:13.5px}
+.group + .grid .project-link h3{font-family:Inter,Arial,sans-serif;font-weight:500}
 @media(min-width:851px) and (max-width:1290px){
   .c .home{grid-template-columns:minmax(302px,40%) minmax(0,1fr)}
 }
@@ -217,7 +217,6 @@ dialog article img{max-height:72vh}
   .photo-row,.home .photo-row{flex-direction:column;gap:16px}
   .photo-row .card{width:100%}
 }
-.intro .tagline{font-size:min(14px,4.1cqi)}
 .tags{margin-top:0}
 .project-info{font-size:12px;line-height:1.45;color:#806b63;margin:3px 0 10px;text-wrap:pretty}
 .project-info span{white-space:nowrap}
@@ -227,7 +226,7 @@ dialog article img{max-height:72vh}
 .home .card p + .tags{margin-top:7px;font-size:11px}
 
 /* Reading text only. Use the native Apple system font where available. */
-.intro p:not(.tagline),.card p,.story > p,.story-body > p,.story-body li,.tags,.project-info{
+.intro p,.card p,.story > p,.story-body > p,.story-body li,.tags,.project-info{
   font-family:-apple-system,BlinkMacSystemFont,Inter,Arial,sans-serif;
   letter-spacing:-.01em;
 }
