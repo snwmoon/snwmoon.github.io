@@ -194,7 +194,7 @@ dialog article{touch-action:pan-y}
 .home .hero .intro,.c .home .card p{font-size:13px;line-height:1.5}
 .home .hero .intro{font-size:14px}
 @media(max-width:650px){
-  .home .hero .intro{font-size:17px}
+  .home .hero .intro{font-size:16px}
   .c .role{font-size:20px}
 }
 .group + .grid .project-link h3{font-family:Inter,Arial,sans-serif;font-weight:500}
