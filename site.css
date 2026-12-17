@@ -167,7 +167,8 @@ h1,.b h1:not(.sub),.c h1:not(.sub){font-size:min(10.3vw,50px)}
 .poster>span>span{font-size:13px;white-space:nowrap}
 .poster img{display:block;width:100%;height:auto;border-radius:6px}
 .workshop-images{display:flex;gap:clamp(10px,2vw,18px);margin-top:28px}
-.workshop-images a{min-width:0;cursor:zoom-in;font-size:13px}
+.workshop-images>*{min-width:0;font-size:13px}
+.workshop-images a{cursor:zoom-in}
 .workshop-images img{display:block;width:100%;height:auto;border-radius:6px;margin-bottom:6px}
 @font-face{font-family:Inter;src:url("assets/Inter.ttf") format("truetype");font-weight:100 900;font-display:swap}
 .pub p strong{font-family:Inter,Arial,sans-serif;font-weight:600;color:var(--ink)}
