@@ -5,6 +5,11 @@
 .preview:hover svg{transform:scale(1.04)}
 .preview .expand{position:absolute;right:6px;top:6px;border-radius:50%;width:27px;height:27px;font:19px/27px Arial;background:#fffdf9e8}
 .project-link{display:block}
+.poster-preview{position:relative}
+.poster-thumb{position:absolute;right:2%;bottom:3%;display:flex;align-items:end;justify-content:end;min-width:44px;min-height:44px;padding:4px;width:23%;height:31%}
+.poster-thumb img{max-width:100%;max-height:100%;border:2px solid white;border-radius:2px;box-shadow:0 2px 6px #3a2b2633;transform:rotate(6deg);transition:transform .2s;transform-origin:bottom right}
+.poster-thumb:is(:hover,:focus-visible) img{transform:rotate(0) scale(1.13)}
+@media(prefers-reduced-motion:reduce){.poster-thumb img{transition:none}}
 .project-link:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .demo-modal{padding:14px;width:min(96vw,850px)}
 .demo-nav{display:flex;justify-content:space-between;align-items:center;font-size:14px;padding:0 5px 12px}
