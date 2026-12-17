@@ -162,6 +162,10 @@ h1,.b h1:not(.sub),.c h1:not(.sub){font-size:min(10.3vw,50px)}
 .outputs{border-top:1px solid #d8c9bc;padding-top:20px}
 .outputs h2{font-size:21px;letter-spacing:-.025em;margin-bottom:8px}
 .outputs .docs{margin-top:12px}
+.poster{display:block;margin-top:28px;cursor:zoom-in}
+.poster>span{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:15px;margin-bottom:10px}
+.poster>span>span{font-size:13px;white-space:nowrap}
+.poster img{display:block;width:100%;height:auto;border-radius:6px}
 @font-face{font-family:Inter;src:url("assets/Inter.ttf") format("truetype");font-weight:100 900;font-display:swap}
 .pub p strong{font-family:Inter,Arial,sans-serif;font-weight:600;color:var(--ink)}
 .pub h2{font-family:"Times New Roman",Times,serif;font-weight:500;font-size:21px;letter-spacing:-.015em;line-height:1.4;margin-bottom:7px;text-wrap:pretty}
