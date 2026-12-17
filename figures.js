@@ -253,7 +253,7 @@ function mount(container,id,title){
 for(const el of document.querySelectorAll('[data-figure]')){
  const id=el.dataset.figure
  if(el.matches('button')){
-   el.innerHTML=preview(id)+'<span class="expand" aria-hidden="true">⤢</span>'
+   el.insertAdjacentHTML('beforeend',preview(id)+'<span class="expand" aria-hidden="true">⤢</span>')
    el.onclick=()=>{
      const dlg=document.createElement('dialog')
      dlg.className='demo-modal'
