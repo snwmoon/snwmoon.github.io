@@ -231,10 +231,35 @@ function search(root){
  root.innerHTML='<div class="browser"><div class="chrome">● ● ●</div>'+logo()+'<div class="query">'+(root.closest('.story')?query:'')+'</div><div class="results">'+seq(3,i=>svg(result(i),120,78))+'</div></div>'
 }
 
-const demos={music,bilingualism:bilingual,'memory-aging':aging,place:context,'memory-development':structure,speech,'cul-er':culture,search}
+function mealScreen(updated=true,offset=0){
+ const dishes=['Tomato pasta','Rice bowl','Lentil soup','Bean tacos','Garden salad','Sesame noodles']
+ const dish=i=>dot(0,0,20,[sand,blue,pink][i%3])+dot(0,0,16,paper)+dot(0,0,13,[sand,warm,clay][i%3])
+   +seq(5,j=>group('rotate('+(72*j+i*17)+')',dot(0,8,3,[clay,'#788c62',ink,blue,paper][(j+i)%5])))
+   +path('M-5 2Q-5-7 4-5Q5 3-5 2Z',ink,1,'#85966d')
+ const searchBox=box(0,0,184,24,warm,12)+dot(14,11,4,'none','stroke="'+ink+'" stroke-width="1.5"')+path('M17 14l4 4')+label(30,16,'Search recipes',12,400,'start')
+ return box(8,5,344,158,'#fffdf9',12,'stroke="#d8c9bc"')+label(26,29,'MealMate',17,700,'start')
+  +at(updated?88:154,updated?38:12,searchBox)
+  +(updated?'':label(180,60,'For you',14,600))
+  +seq(3,i=>at(26+i*106,74,box(0,0,96,76,warm,7)+at(48,28,dish(i+offset))+label(48,65,dishes[i+offset],11,500)))
+}
+function mealmate(root){
+ root.innerHTML=pills(['Pilot · 3 users','Redesign · 13 users'],1)+'<div class="meal-screen" aria-live="polite"></div><button type="button" class="meal-refresh">↻ Refresh suggestions</button>'
+ const refresh=root.querySelector('.meal-refresh')
+ let offset=0
+ function render(updated){
+   const screen=root.querySelector('.meal-screen')
+   screen.innerHTML=svg(mealScreen(updated,offset),360,168)
+   refresh.style.visibility=updated?'visible':'hidden'
+ }
+ select(root,i=>{offset=0;render(i===1)})
+ refresh.onclick=()=>{offset=3-offset;render(true)}
+ render(true)
+}
+const demos={music,bilingualism:bilingual,'memory-aging':aging,place:context,'memory-development':structure,speech,'cul-er':culture,mealmate,search}
 function preview(id){
  let art
  switch(id){
+ case 'mealmate':art=at(1,12,mealScreen(),.78);break
  case 'music':art=wave(5,52,167,38,52)+bold(5,113,167,21)+at(180,21,brain(1),1.19)+arrow(145,81,179,81);break
  case 'bilingualism':art=at(-9,1,scatter(),.89)+at(164,15,box(130,10,57,115,pink)+path(erp(1),ink,3)+path(erp(0),clay,2),.74);break
  case 'memory-aging':art=at(30,0,gps());break
