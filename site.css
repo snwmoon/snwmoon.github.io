@@ -68,6 +68,7 @@ body:has(.gallery-title)::before{
 .gallery-quote blockquote{display:inline;margin:0}
 .gallery-quote figcaption{display:inline;white-space:nowrap;font-size:.82em;color:#795047}
 .group{font-size:26px;margin:52px 0 20px}
+.grid + .group{border-top:1px solid #ebded9;padding-top:32px}
 .pub{border-top:1px solid #d8c9bc;padding:18px 0}
 .pub:target{position:relative;isolation:isolate;scroll-margin-top:20vh;outline:none}
 .pub:target::before{content:"";position:absolute;inset:5px -12px;z-index:-1;border-radius:5px;border-left:3px solid #709bcc;background:#9bbadc26;pointer-events:none}
