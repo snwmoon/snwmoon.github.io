@@ -294,3 +294,9 @@ dialog article img{max-height:72vh}
 .bio-wave svg{display:block;width:43%;height:100%;stroke:#acbfd4;stroke-width:1.55;stroke-linecap:round}
 @media(min-width:701px) and (max-width:850px){.c .home .hero :is(.intro,.docs){width:87%;justify-self:end}}
 @media(max-width:700px){.bio-wave{display:none}}
+@media(min-width:701px){
+.home .identity{display:flex;flex-direction:column;align-items:flex-start;padding-top:12px}
+.home .identity .status{order:-1;margin:0 0 13px 3px}
+.c .home .hero .role{font-size:clamp(21px,1.65vw,26px)}
+.c .home .hero .intro{margin-top:-14px}
+}
