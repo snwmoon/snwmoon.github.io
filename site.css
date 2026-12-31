@@ -266,7 +266,7 @@ dialog article img{max-height:72vh}
 .c .home .hero .role{font-size:clamp(23px,1.85vw,29px);min-height:0;gap:12px;letter-spacing:-.04em}
 .identity .status{background:none;padding:0;border-radius:0;gap:9px;color:#71504b;margin:19px 0 0 3px;font:13px Inter,Arial,sans-serif}
 .identity .status:before{background:#6995be;box-shadow:0 0 0 4px #dfebf4}
-.c .home .hero .intro{grid-column:1/-1;margin:0;max-width:none;font-size:16px;line-height:1.6;text-wrap:pretty}
+.c .home .hero .intro{grid-column:1/-1;margin:0;max-width:min(100%,max(34rem,85%));font-size:15px;line-height:1.6;text-wrap:pretty}
 .c .home .hero .docs{grid-column:1/-1;gap:20px;font-size:14px}
 .c .home .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .c .home .grid:not(.photos) .card:first-child{grid-column:auto}
