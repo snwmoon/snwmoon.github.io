@@ -298,5 +298,5 @@ dialog article img{max-height:72vh}
 .home .identity{display:flex;flex-direction:column;align-items:flex-start;padding-top:12px}
 .home .identity .status{order:-1;margin:0 0 13px 3px}
 .c .home .hero .role{font-size:clamp(21px,1.65vw,26px)}
-.c .home .hero .intro{margin-top:-14px}
+.c .home .hero .intro{margin-top:-9px}
 }
